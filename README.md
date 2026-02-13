@@ -8,7 +8,7 @@
 - Salehin
 - Raghavi
 
-1. ******Who**: Fintech Company
+1. **Who**: Fintech Company
 2. **Why**: To determine whether an applicant is eligible for a loan based on their financial and demographic information. The goal is to develop a machine learning model that accurately predicts loan approval outcomes to support lending decisions and reduce default risk.
 3. **How**: We used the Loan Eligibility Dataset to train and test the machine learning models. The dataset will undergo preprocessing, including handling missing values, encoding categorical variables etc. We will then split the dataset into training and testing sets, apply model training and hyperparameter tuning, and evaluate model performance. Visualization techniques will be used to interpret model results.
 4. **What**:
