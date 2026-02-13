@@ -18,5 +18,5 @@
    d. **Components**: Use the mode for categorical columns and the median for numerical columns ( to minimize the impact of outliers.Encode categorical variables using Label Encoding or One-Hot Encoding.Scale numerical features using StandardScaler or MinMaxScaler for better model convergence.Divide data into training (80%) and testing (20%) set.Train three models – Binary Classification, Random Forest, and Support Vector Classifier (SVC). Use GridSearchCV or RandomizedSearchCV to optimize key model parameters such as number of estimators, kernel type, and regularization strength.Evaluate models using accuracy, precision, recall, F1-score, and ROC-AUC score.Generate confusion matrices to visualize true and false predictions.Compare their performance on validation metrics. Visualize model performance comparisons using or heatmaps.
 
 ### Dataset Location:
-● Kaggle: 
-  ○ https://www.kaggle.com/datasets/vikasukani/loan-eligible-dataset
+- Kaggle: 
+  - https://www.kaggle.com/datasets/vikasukani/loan-eligible-dataset
